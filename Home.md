@@ -24,13 +24,13 @@ This is the method I recommend as there isn't a reason for you to be performing 
 
 Run `node beepboop.js` and the bot will perform first time setup. When the bot asks you if you want to use automated setup, type `y` or `yes`.
 
-It will then ask you several questions. To find out what these questions mean and their significance, as well as how to answer them correctly (The bot is almost fool-proof, but that doesn't mean it can't be broken), please go to the [config explanation page](example.com)
+It will then ask you several questions. To find out what these questions mean and their significance, as well as how to answer them correctly (The bot is almost fool-proof, but that doesn't mean it can't be broken), please go to the [config explanation page](https://github.com/Garlicvideos/reddits-nightmare/wiki/Configurations)
 
 
 #### Manual
 
 Setting up manually is highly disencouraged as human error will likely occur.
-But maybe you're adventurous. Head on over to the [manual installation guide](example.com) for instructions on how to setup this bot by yourself, without the help of modern technology.
+But maybe you're adventurous. Head on over to the [manual installation guide](https://github.com/Garlicvideos/reddits-nightmare/wiki/Manual-Installation) for instructions on how to setup this bot by yourself, without the help of modern technology.
 
 
 ### Modification of files
