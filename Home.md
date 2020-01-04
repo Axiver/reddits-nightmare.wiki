@@ -13,6 +13,9 @@ You need Nodejs and npm (which comes with nodejs) to use this bot.
 
 [Download Nodejs and npm](https://nodejs.org/en/)
 
+#### The bot
+Download the bot by going to [the releases page](https://github.com/Garlicvideos/reddits-nightmare/releases) and download the zip of the latest release.
+
 #### Node packages
 
 After downloading Nodejs and npm, `cd` into the directory you installed the bot to and run `npm i`. It should automatically install all the needed modules for this bot to work.
