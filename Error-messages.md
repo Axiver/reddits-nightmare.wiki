@@ -41,7 +41,7 @@ Instagram thinks that we are a bot, and they are correct on that, kudos to them.
 
 *Solution*: Login to the Instagram account on a web browser or the Instagram app on your phone. Afterwards, you will see a verification menu pop up. Follow the instructions there and reboot this bot.
 
-##### There is support for the bot to automatically bypass the verification, but the API Library being used has a bug regarding that feature. When the bug is fixed on their end, I will enable the module on this bot.
+**There is support for the bot to automatically bypass the verification, but the API Library being used has a bug regarding that feature. When the bug is fixed on their end, I will enable the module on this bot.**
 
 
 ## Your account.json file is broken.
