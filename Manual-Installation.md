@@ -6,19 +6,38 @@
 Create these files and directories relative to the bot's current path
 * /configs
 * /configs/customcaption.txt
-* /configs/account.json
+* /configs/config.json
 * /configs/subreddits.txt
 
 
 ## Configuring the bot
-### account.json
-Open up `/configs/account.json` in a text editor.
+### config.json
+Open up `/configs/config.json` in a text editor.
 
-Copy and paste `{"insta_username":"username","autohashtags":"no","ocr":"no","sort":"hot","top":"15","insta_password":"password"}`
+Copy and paste
+```
+{
+  "instagram": {
+    "insta_username": "username",
+    "insta_password": "password",
+    "frequency": 1500000
+  },
+  "postProcess": {
+    "autohashtags": "no",
+    "ocr": "no"
+  },
+  "snooper": {
+    "sort": "hot",
+    "top": 15
+  }
+}
+```
 
 Afterwards, replace `username` with the username of the Instagram account you'd like this bot to operate on.
 
 Likewise, replace `password` with the password of the Instagram account associated with the username in `insta_username`.
+
+`1500000` can be replaced with any interval you'd like, in milliseconds.
 
 You may replace `no` with `yes` to enable individual modules of the bot, such as `autohashtags` and `ocr`. 
 
