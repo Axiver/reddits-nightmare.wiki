@@ -28,14 +28,6 @@ The session information could not be saved to `./cookies/session.json`
 If you are on Linux, is the bot running in the root folder? If so, run it somewhere else.
 
 
-## There was an error while trying to update account.json with the new password
-The bot was unable to update `insta_password` in `account.json` with the new password you gave it, when the old one failed.
-
-*Solution*: Restart the bot. If that does not work, ensure that node is being ran with permissions to create directories.
-
-If you are on Linux, is the bot running in the root folder? If so, run it somewhere else.
-
-
 ## Instagram wants us to prove that we are human!
 Instagram thinks that we are a bot, and they are correct on that, kudos to them.
 
@@ -44,18 +36,18 @@ Instagram thinks that we are a bot, and they are correct on that, kudos to them.
 **There is support for the bot to automatically bypass the verification, but the API Library being used has a bug regarding that feature. When the bug is fixed on their end, I will enable the module on this bot.**
 
 
-## Your account.json file is broken.
-Something is wrong with your `account.json` file. It could have been caused by manual setup, or could've been caused due to some odd corruption(?)
-
-*Solution*: Delete `/configs/account.json` and reboot the bot. It will automatically perform first-time setup again, but don't worry, your subreddit list and custom caption is safe.
-
-
 ## There was an error while trying to mark the image as uploaded
 The bot was unable to move the image from `/assets/images/approved` to `/assets/images/uploaded`
 
 *Solution*: Restart the bot. If that does not work, ensure that node is being ran with permissions to create directories.
 
 If you are on Linux, is the bot running in the root folder? If so, run it somewhere else.
+
+
+## There was a problem uploading the Image to Instagram
+Instagram has rejected our image upload for an unknown reason
+
+*Solution*: [Open up a issue here](https://github.com/Garlicvideos/reddits-nightmare/issues/new)
 
 
 ## There was an error while trying to unapprove the image
@@ -88,6 +80,14 @@ The image has an aspect ratio that is not accepted by Instagram.
 
 ## Error encountered while unapproving image
 The bot was unable to move the image from `/assets/images/approved` to `/assets/images/error`
+
+*Solution*: Restart the bot. If that does not work, ensure that node is being ran with permissions to create directories.
+
+If you are on Linux, is the bot running in the root folder? If so, run it somewhere else.
+
+
+## There was an error while trying to update config.json with the new password
+The bot was unable to update `insta_password` in `config.json` with the new password you gave it, when the old one failed.
 
 *Solution*: Restart the bot. If that does not work, ensure that node is being ran with permissions to create directories.
 
