@@ -3,7 +3,8 @@ Here are all of the config options available with the bot.
 
 ## account.json
 
-### insta_username (What is your Instagram account username?)
+### instagram
+#### insta_username (What is your Instagram account username?)
 The username of the Instagram account you'd like to use this bot on
 
 _Accepted values: anything_
@@ -11,39 +12,7 @@ _Accepted values: anything_
 _Defaults to: null_
 
 
-### autohashtags (Would you like the bot to automatically generate hashtags for you?)
-Specifies if the hashtag generation feature of the bot is enabled
-
-_Accepted values: yes/no_
-
-_Defaults to: no_
-
-
-### ocr (Would you like OCR to be enabled?)
-Specifies if the Image recognition module of the hashtag generation feature of the bot is enabled
-
-_Accepted values: yes/no_
-
-_Defaults to: no_
-
-
-### sort (How would you like the bot to sort?)
-Specifies which sorting method the bot should browse.
-
-_Accepted values: hot/top_24/top_day/controversial/rising_
-
-_Defaults to: hot_
-
-
-### top (How many posts would you like to monitor?)
-Specifies the amount of posts the bot should be monitoring. E.g. It is set to 12, therefore the top 12 posts of the hot section of r/all is monitored. If any of these posts get taken over by a new one, the bot will download them.
-
-_Accepted values: numerical_
-
-_Defaults to: 15_
-
-
-### insta_password (What is the password associated with Instagram account?)
+#### insta_password (What is the password associated with Instagram account?)
 _This option is only present if you enable `Remember me`_. 
 
 **I discourage using this as the requirement of typing in your password on every boot is no longer required anyways.**
@@ -53,6 +22,48 @@ The password associated with the Instagram account in [insta_username](#insta_us
 _Accepted values: anything_
 
 _Defaults to: null_
+
+
+#### frequency (How often (in milliseconds) would you like the bot to upload to Instagram?)
+The frequency at which the bot should be uploading to Instagram
+
+_Accepted values: numerical_
+
+_Defaults to: 1500000_
+
+
+### postProcess
+#### autohashtags (Would you like the bot to automatically generate hashtags for you?)
+Specifies if the hashtag generation feature of the bot is enabled
+
+_Accepted values: yes/no_
+
+_Defaults to: no_
+
+
+#### ocr (Would you like OCR to be enabled?)
+Specifies if the Image recognition module of the hashtag generation feature of the bot is enabled
+
+_Accepted values: yes/no_
+
+_Defaults to: no_
+
+
+### snooper
+#### sort (How would you like the bot to sort?)
+Specifies which sorting method the bot should browse.
+
+_Accepted values: hot/top_24/top_day/controversial/rising_
+
+_Defaults to: hot_
+
+
+#### top (How many posts would you like to monitor?)
+Specifies the amount of posts the bot should be monitoring. E.g. It is set to 12, therefore the top 12 posts of the hot section of r/all is monitored. If any of these posts get taken over by a new one, the bot will download them.
+
+_Accepted values: numerical_
+
+_Defaults to: 15_
 
 
 ## subreddits.txt  (What subreddit(s) do you want to whitelist?)
