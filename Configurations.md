@@ -1,7 +1,7 @@
 # Configurations
 Here are all of the config options available with the bot.
 
-## account.json
+## config.json
 
 ### instagram
 #### insta_username (What is your Instagram account username?)
